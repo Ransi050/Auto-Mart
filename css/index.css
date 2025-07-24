@@ -1,0 +1,291 @@
+.landing {
+  width: 100%;
+  height: 100vh;
+}
+
+.landing img {
+  width: 80%;
+}
+
+#am{
+  width: 90%;
+  position: absolute;
+  left: 50%;
+  top: 30%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  animation: am 0.5s linear;
+}
+@keyframes am {
+  from {
+    top: 25%;
+    opacity: 0;
+  }
+}
+
+
+.landing .car {
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  transform: translate(-50%, -50%);
+  
+}
+
+#c1{
+  animation: c1 15s linear infinite;
+}
+@keyframes c1 {
+  0%{
+    opacity: 0;
+    left: 45%;
+  }
+  25%{
+    opacity: 1;
+    left: 50%;
+  }
+  27%{
+    opacity: 0;
+  }
+  50%{
+    opacity: 0;
+  }
+  75%{
+    opacity: 0;
+  }
+  100%{
+    opacity: 0;
+  }
+}
+#c2{
+  animation: c2 15s linear infinite;
+}
+@keyframes c2 {
+  0%{
+    opacity: 0;
+  }
+  25%{
+    opacity: 0;
+    
+  }
+  27%{
+    opacity: 0;
+    left: 55%;
+  }
+  50%{
+    opacity: 1;
+    left: 50%;
+  }
+  52%{
+    opacity: 0;
+  }
+  75%{
+    opacity: 0;
+  }
+  100%{
+    opacity: 0;
+  }
+}
+#c3{
+  animation: c3 15s linear infinite;
+}
+@keyframes c3 {
+  0%{
+    opacity: 0;
+  }
+  25%{
+    opacity: 0;
+  }
+  50%{
+    opacity: 0;
+    
+  }
+  52%{
+    opacity: 0;
+    left: 45%;
+  }
+  75%{
+    opacity: 1;
+    left: 50%;
+  }
+  100%{
+    opacity: 0;
+  }
+}
+
+.about {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.abouIn {
+  display: flex;
+  width: 80%;
+}
+.about .imageLogo {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about .imageLogo img {
+  width: 80%;
+}
+.about .des {
+  color: white;
+  width: 50%;
+  text-align: justify;
+}
+
+.table {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+.tableIn {
+  width: 80%;
+}
+.tableIn table {
+  width: 100%;
+  color: white;
+  border-collapse: collapse;
+}
+.tableIn table th {
+  text-align: left;
+  padding: 10px; border: 1px solid white;
+}
+.tableIn table td {
+  text-align: left;
+  padding: 10px; border: 1px solid white;
+}
+
+
+
+.services {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.services .servicesIn {
+  width: 90%;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.services .servicesIn .card {
+  width: 300px;
+  height: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  margin: 10px;
+  color: white;
+  background-color: rgb(72, 72, 72);
+}
+.rating {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.services .servicesIn .card img {
+  width: 40%;
+}
+
+
+@media (max-width:1200px) {
+  .landing {
+    width: 100%;
+    height: 50vh;
+    margin-top:70px ;
+  }
+  #am{
+    top: 20%;
+  }
+  @keyframes am {
+    from {
+      top: 15%;
+      opacity: 0;
+    }
+  }
+  .landing .car {
+    top: 35%;
+    
+  }
+}
+
+@media (max-width:912px) {
+   
+      .abouIn {
+        display: block;
+        width: 80%;
+      }
+      .about .imageLogo {
+        width: 100%;
+      }
+      .about .imageLogo img {
+        width: 80%;
+      }
+      .about .des {
+        width: 100%;
+        margin-top: 30px;
+      }
+
+
+      .services .servicesIn {
+        width: 90%;
+        grid-template-columns: auto auto;
+      }
+  }
+
+
+  @media (max-width:540px) {
+
+    .landing {
+      width: 100%;
+      height: 50vh;
+      margin-top:70px ;
+    }
+    #am{
+      top: 25%;
+    }
+    @keyframes am {
+      from {
+        top: 15%;
+        opacity: 0;
+      }
+    }
+    .landing .car {
+      top: 35%;
+      
+    }
+    .landing img {
+      width: 90%;
+    }
+
+
+    .abouIn {
+        display: block;
+        width: 90%;
+      }
+    .services .servicesIn {
+        width: 90%;
+        grid-template-columns: auto ;
+    }
+    .services .servicesIn .card {
+        width: 100%;
+        margin: 10px 0px 0px 0px;
+    }
+    .tableIn {
+        width: 90%;
+        overflow-x: scroll;
+    }
+  }

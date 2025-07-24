@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #272727;
+}
+
+.navbar{
+    width: 100%;
+    height: 70px;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background-color: #272727;
+}
+.navbar .logo img{
+    width: 100px;
+}
+
+.navbar .links ul{
+    list-style: none;
+    display: flex;
+    
+}
+.navbar .links ul li a{
+    text-decoration: none;
+    color: white;
+    margin-right: 20px;
+    transition: .2s;
+}
+.navbar .links ul li a:hover{
+
+    color:#fbb03c;
+    
+}
+#menu{
+    display: none;
+    position: fixed;
+    right: 30px;
+    top: 15px;
+    width: 40px;
+    z-index: 3000;
+}
+
+.navMobile{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    left: -100%;
+    top: 0;
+    z-index: 999;
+    background-color: #000000;
+    transition: .5s;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navMobile ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    padding-left: 10px;
+    margin-top: 30px;
+}
+.navMobile.active{
+    left: 0;
+}
+
+
+@media (max-width: 540px) {
+    .navbar .links ul{
+        display: none;
+        
+    }
+    #menu{
+        display: flex;
+    }
+  }

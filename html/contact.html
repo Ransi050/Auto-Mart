@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact</title>
+        <link rel="stylesheet" href="../css/navBar.css">
+        <link rel="stylesheet" href="../css/contact.css">
+        <link rel="stylesheet" href="../css/footer.css">
+        <script src="../js/menu.js"></script>
+    </head>
+    <body>
+        <div class="navbar">
+            <div class="logo">
+                <a href="./index.html"><img src="../images/logo.png" alt></a>
+            </div>
+            <div class="links">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./gallery.html">Gallery</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <img src="../images/menu.svg" alt="" id="menu" onclick="menu()">
+        </div>
+        <div class="navMobile" id="mobMenu">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="topic"><h1>Contact Us</h1></div>
+
+        <div class="conCard">
+            <div class="conCardIn">
+                <a href="tel:+94xxxxxxxxx">
+                    <div class="card">
+                        <div class="cardIn">
+                            <div class="cImg"><img src="../images/phone.png" alt></div>
+                            <h3>+94 xx xxxxxxx</h3>
+                        </div>
+                    </div>
+                </a>
+                <a href="mailTo:info@automart.lk">
+                    <div class="card">
+                        <div class="cardIn">
+                            <div class="cImg"><img src="../images/mail.png" alt></div>
+                            <h3>info@automart.lk</h3>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="card">
+                    <div class="cardIn">
+                        <a href="#"></a>
+                        <div class="cImg"><img src="../images/location.png" alt></div>
+                        <h3>Colombo</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form">
+            <form action="#">
+
+                <div class="name">
+                    <div class="fName" style="padding-right: 10px;">
+                        <span>First Name</span> <br>
+                        <input type="text" name="fName">
+                    </div>
+                    <div class="lName">
+                        <span>Last Name</span><br>
+                        <input type="text" name="lName">
+                    </div>
+                </div>
+
+                <span>Contact Number</span><br>
+                <input type="text" name="cNumber"><br>
+
+                <span>Vehicle Number</span><br>
+                <input type="text" name="vNumber"><br>
+
+                <span>Vehicle Category</span><br>
+                <select name="category" id>
+                    <option value selected disabled>Select</option>
+                    <option value>Small Car</option>
+                    <option value>Sedan</option>
+                    <option value>Van</option>
+                </select>
+
+                <input type="submit" value="Submit">
+
+            </form>
+        </div>
+
+        <div class="footer">
+            <p>Copyright © 2023 Auto Mart. All Rights Reserved</p>
+        </div>
+
+    </body>
+</html>
